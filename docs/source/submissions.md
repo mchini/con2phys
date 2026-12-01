@@ -1,6 +1,8 @@
 # Submit your answers
 
-If you are ready to submit your CON²PHYS answers, please complete the online form at the link below and upload your completed questionnaire as a single PDF.
+The 30 November 2026 submission deadline has passed. If you’ve already emailed Mattia Chini to ask for an extension, you can still use the form below. If you missed the deadline and would still like to contribute, please [email Mattia](mailto:mchini@uliege.be) so we can see what’s possible.
+
+When you submit, upload your completed questionnaire as a single PDF.
 
 We will use your information **exclusively** to keep you updated on the progress of CON²PHYS and to manage **co-authorship** on the ensuing paper.
 

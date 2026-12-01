@@ -10,15 +10,22 @@ yet their definitions and implementations vary widely depending on who you ask.
 
 Do these differences make a difference? That’s precisely the empirical question that CON²PHYS will answer.
 
+(project-timeline)=
+## Thank you for an incredible response!
+
+*1 December 2026*
+
+We’re thrilled by the response to CON²PHYS. We’re on track to receive **well over 50 submissions**, far more than we expected! Thank you to everyone who put time and care into their analyses.
+
+The 30 November 2026 submission deadline has passed. If you’ve already emailed Mattia Chini to ask for an extension, you can still [submit through the usual form](submissions.md). If you missed the deadline and would still like to contribute, [email Mattia](mailto:mchini@uliege.be) and we’ll do our best to find a way to include your submission.
+
+We can’t wait to dig into the analyses and keep developing the agent-only track. Check back here for results and updates on the project’s progress. In **September 2027**, we’ll launch **CON2CAL**, our follow-up project based on calcium imaging.
+
 ## How does the project work?
 
-We will give you a single dataset to analyze and 15 multiple-choice questions to answer. 
-The questions are seemingly straightforward and deliberately underspecified, and you will answer them using your own assumptions and pipelines. 
-The goal is to reveal how our everyday analytical choices -- often arbitrary, often invisible -- might ultimately lead to different results. 
+Participants analyze a single dataset and answer 15 multiple-choice questions. The questions are seemingly straightforward and deliberately underspecified, and participants answer them using their own assumptions and pipelines. The goal is to reveal how our everyday analytical choices, often arbitrary and invisible, might ultimately lead to different results.
 
-Participation is open to all neuroscientists with substantial prior systems neuroscience experience regardless of the subdiscipline: 
-from computational to molecular neuroscience, and everything in between. Participation comes with a concrete incentive: 
-you are expected to invest roughly 30–50 hours of work and will be **included as co-author on the main CON²PHYS manuscript**.
+Participation was open to neuroscientists with substantial prior systems neuroscience experience across disciplines, from computational to molecular neuroscience. We estimate that participation takes roughly 30–50 hours, and all substantive submissions are eligible for **co-authorship on the main CON²PHYS manuscript**.
 
 ## News and coverage
 
@@ -38,29 +45,9 @@ you are expected to invest roughly 30–50 hours of work and will be **included 
 
 <section class="updates-callout" aria-labelledby="updates-callout-title">
   <h2 id="updates-callout-title">Follow the project</h2>
-  <p>Interested in following CON²PHYS without participating right now? Sign up to receive occasional updates about new results, events, publications, and opportunities to participate.</p>
+  <p>Sign up to receive occasional updates about new results, events, publications, and opportunities to participate.</p>
   <p class="updates-callout__action"><a class="updates-callout__link" href="get_updates.html">Get CON²PHYS updates →</a></p>
 </section>
-
-## Postdoctoral opportunity
-
-<section class="opportunity-card" aria-labelledby="postdoctoral-opportunity-title">
-  <p class="opportunity-card__eyebrow">Open position</p>
-  <h3 id="postdoctoral-opportunity-title">Join the CON²PHYS team</h3>
-  <p>The Chini Lab at the University of Liège is recruiting a postdoctoral researcher to work on CON²PHYS and related projects.</p>
-  <p>Interested candidates should email Mattia Chini at <a href="mailto:mchini@uliege.be">mchini@uliege.be</a>, attaching their CV and including a brief explanation of why they are interested in the position and in this line of research.</p>
-  <div class="opportunity-card__actions">
-    <a class="opportunity-card__primary-link" href="mailto:mchini@uliege.be?subject=Postdoctoral%20opportunity%20%E2%80%94%20CON2PHYS">Express your interest →</a>
-    <a class="opportunity-card__secondary-link" href="https://www.chinilab.com/" target="_blank" rel="noopener noreferrer">Learn more about the Chini Lab →</a>
-  </div>
-</section>
-
-## Project timeline
-
-The CON²PHYS project is **now open for participation**.
-You can submit your analyses and questionnaire responses until 30 November 2026.
-
-Ready to get started? Go to [How to Participate](how_to_participate.md) to find out how this works in practice.
 
 ## Supported by
 

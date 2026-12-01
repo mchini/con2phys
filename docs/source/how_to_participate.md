@@ -1,5 +1,7 @@
 # How to Participate
 
+The 30 November 2026 submission deadline has passed. If you’ve already emailed Mattia Chini to ask for an extension, you can still [submit your answers](submissions.md). If you missed the deadline and would still like to contribute, please [email Mattia](mailto:mchini@uliege.be) so we can see what’s possible.
+
 ## Step 1: Download the data and the questionnaire
 
 (dataset-update-mouse-12)=
