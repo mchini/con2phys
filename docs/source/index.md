@@ -19,7 +19,7 @@ We’re thrilled by the response to CON²PHYS. We’re on track to receive **wel
 
 The 30 November 2026 submission deadline has passed. If you’ve already emailed Mattia Chini to ask for an extension, you can still [submit through the usual form](submissions.md). If you missed the deadline and would still like to contribute, [email Mattia](mailto:mchini@uliege.be) and we’ll do our best to find a way to include your submission.
 
-We can’t wait to dig into the analyses and keep developing the agent-only track. Check back here for results and updates on the project’s progress. In **September 2027**, we’ll launch **CON2CAL**, our follow-up project based on calcium imaging.
+We can’t wait to dig into the analyses and keep developing the agent-only track. Check back here for results and updates on the project’s progress. In **September 2027**, we’ll launch **CON2CAL**, our follow-up project based on calcium imaging. The project will kick-off at the 2027 Bernstein Conference in Lausanne. More info to follow!
 
 ## How does the project work?
 
